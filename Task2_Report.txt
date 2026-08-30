@@ -1,0 +1,29 @@
+CODEALPHA DATA SCIENCE INTERNSHIP
+TASK 2: UNEMPLOYMENT ANALYSIS WITH PYTHON
+
+Objective:
+To analyze unemployment-rate data, identify important trends and patterns, study the impact of COVID-19, and compare unemployment across regions and areas.
+
+Methodology:
+1. Load the Unemployment in India dataset.
+2. Clean column names and convert the Date field into datetime format.
+3. Check and handle missing values.
+4. Calculate descriptive statistics.
+5. Calculate the monthly average unemployment rate.
+6. Compare unemployment before March 2020 with March 2020 onward to examine the COVID-19 period.
+7. Analyze average unemployment by region.
+8. Compare Rural and Urban unemployment where the Area field is available.
+9. Examine month-wise seasonal patterns.
+10. Visualize correlations among unemployment indicators.
+
+Expected Deliverables:
+- Overall unemployment trend chart
+- COVID-19 impact chart
+- Top regional unemployment chart
+- Rural vs Urban comparison
+- Month-wise seasonal trend
+- Correlation heatmap
+- Console-based summary statistics
+
+Conclusion:
+The project provides a complete exploratory data-analysis workflow for unemployment data. It uses Python to clean, analyze and visualize the dataset and focuses on the exact areas required by CodeAlpha Task 2. The numerical results are generated directly when the notebook or Python script is executed.

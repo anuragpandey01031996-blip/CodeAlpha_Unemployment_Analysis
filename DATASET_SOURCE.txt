@@ -1,0 +1,4 @@
+Dataset source used by this project:
+https://raw.githubusercontent.com/deepanshudagdi/Unemployment-in-India/main/Unemployment%20in%20India.csv
+
+A local file named "Unemployment in India.csv" can be placed in this folder. The script automatically uses the local file when available; otherwise it reads the source URL.
